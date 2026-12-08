@@ -1,0 +1,22 @@
+# Decision log (summary)
+
+Full log with evidence, alternatives, risks and rubric links is kept in the process portfolio. One line per decision here.
+
+| Date | Decision | Evidence |
+|---|---|---|
+| 30 Sep 2026 | Pilot with 20 country-free questions (AI-drafted, declared) | Pilot kit |
+| 5 Oct 2026 | Crawler switched to a browser User-Agent + `From` header after CloudFront 403s | Snapshot notes |
+| 8 Oct 2026 | Proposal submitted on the Irish public-services benchmark | Proposal (11 Oct) |
+| 12 Oct 2026 | Snapshots and runs moved to the home server (mcserver2) | Snapshot summary |
+| 20–21 Oct 2026 | Permission requested from the CIB with full disclosure; granted incl. a January re-run | CIB emails |
+| 2–3 Nov 2026 | Stay on the topic; LLMs stay at the core (supervisor meeting 1) | Meeting notes |
+| 30 Nov 2026 | Mid-point schedule compressed: mini-study of 60 answers | Hours estimate vs plan |
+| 1 Dec 2026 | Every decision checked for trigger, evidence, alternatives, risks and rubric fit | Grading rubric |
+| 1 Dec 2026 | Mini-study question set: 10 Budget-sensitive source pages incl. one already-in-force control | Snapshot diff |
+| 1 Dec 2026 | Labelling rules: date in every condition, HEDGED strict + lenient, PARTLY = 0.5, harm tied to an action | Labelling guide v1 |
+| 1 Dec 2026 | Novelty claim narrowed to the announced-not-yet-legislated, single-page case | Novelty review (1 Dec) |
+| 1 Dec 2026 | RQ1 rate scored by script + manual adjudication; harm scale 0–3 | Novelty review findings |
+| 1 Dec 2026 | Plan B (prompt injection on local agents) considered, not chosen | Landscape note |
+| 1 Dec 2026 | Truth defined by the page; reference dates 15 Dec 2026 / 15 Feb 2027; January page in the full study only | Social Welfare Bill 2026 timeline |
+| 2 Dec 2026 | RQ2 (192 answers) and RQ3 (+~15 non-Budget questions) in the full study; one API reference model in January | Novelty review §2–§3 |
+| 8 Dec 2026 | Repository layout set; scripts to be moved here from the server working copy | This commit |

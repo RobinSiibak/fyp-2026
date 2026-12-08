@@ -216,3 +216,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- FYP project ---
+# Raw Citizens Information snapshots stay out of git (≈26 MB each, kept on mcserver2 + laptop; checksums in data/README.md)
+snapshots/
+*.zip
+.venv/
+# Pilot labelling key stays sealed until labelling is done
+results/*labelling_key*
