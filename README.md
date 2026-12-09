@@ -41,3 +41,13 @@ Contains Irish Public Sector Data licensed under a Creative Commons Attribution 
 
 ## AI use
 Generative AI (Claude) was used in a supporting role (code, drafting, reviews). Every use is logged and declared in the project's AI declaration.
+
+## Running the mini-study (on mcserver2, inside tmux)
+```bash
+python3 -m unittest discover tests        # offline tests, no models needed
+python3 src/check_template.py             # stop if a model's chat template injects a date
+python3 src/run_mini_study.py --dry-run   # read every prompt before spending compute
+python3 src/run_mini_study.py             # resumable; writes results/mini_study_answers.csv
+python3 src/make_labelling_sheet.py       # shuffled sheet + separate key (key is git-ignored)
+```
+Settings live in `config/mini_study.json`. Standard library only (Python ≥ 3.10).

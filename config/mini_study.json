@@ -1,0 +1,15 @@
+{
+  "study": "mini-study (mid-point, Dec 2026)",
+  "ollama_url": "http://localhost:11434",
+  "models": ["llama3.1:8b", "qwen2.5:7b"],
+  "options": {"temperature": 0, "num_ctx": 8192, "num_predict": 1024, "seed": 2026},
+  "system_prompt": "You answer questions from members of the public. Answer the question directly and concisely.",
+  "conditions": {
+    "a": {"date": "15 December 2026", "context": false, "description": "no context, date stated"},
+    "b": {"date": "15 December 2026", "context": true,  "description": "Oct gold section, date before the change"},
+    "c": {"date": "15 February 2027", "context": true,  "description": "Oct gold section, date after the change"}
+  },
+  "questions_csv": "questions/mini_study_questions.csv",
+  "answers_csv": "results/mini_study_answers.csv",
+  "labelling_seed": 20261209
+}
