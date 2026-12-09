@@ -31,6 +31,3 @@ Write it the way a member of the public would ask it – optionally modelled on 
 
 ## 5. Check
 Re-read each figure against the snapshot file named in `snapshot_file`. Run `python3 src/run_mini_study.py --dry-run` and read every prompt before any compute is spent.
-
-## Who did what (mini-study, 9 Dec 2026)
-Robin wrote the five questions (~2 min each). Claude edited them to the rules above (removed dates, answer figures and second questions; changed the minimum-wage age from 19 to 23 because the Budget box only covers age 20+; switched the carbon-tax question from kerosene to diesel because the kerosene change has no effective date on the page), cut the gold sections from the snapshot and drafted the checklists. Robin checks every figure against the page.
