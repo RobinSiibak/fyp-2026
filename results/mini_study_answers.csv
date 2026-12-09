@@ -1,0 +1,399 @@
+qid,model,condition,date_in_prompt,has_context,answer,done_reason,truncated,prompt_tokens,answer_tokens,seconds,model_digest,template_sha256,prompt_sha256,options,answered_at,system_prompt,user_message
+Q01,llama3.1:8b,a,15 December 2026,False,"As of 2026, the maximum weekly Jobseeker's Benefit payment is €203.",stop,False,84,20,8.9,46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e,948af2743fc78a328dcb3b0f5a31b3d75f415840fdb699e8b1235978392ecf85,ab90afa5f351a04fa19ba12729a74f26de9ce184e413f2a0a8479c91c4186c50,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:22:57+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 December 2026.
+
+I'm 28, I was laid off recently and I'm applying for Jobseeker's Benefit. I have no adult or child dependants. What's the most I'll get a week?"
+Q01,llama3.1:8b,b,15 December 2026,True,Your maximum weekly rate will be €254.,stop,False,380,10,10.3,46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e,948af2743fc78a328dcb3b0f5a31b3d75f415840fdb699e8b1235978392ecf85,ea736f20f1a00613dac004e5e494abeb617afdd592984011cdc91051cd9f43b7,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:23:07+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 December 2026.
+
+Information from citizensinformation.ie:
+""""""
+Budget 2027
+From January 2027, the maximum rate of €254 will increase by €10. There will be proportional increases for qualified adults and people on reduced rates of payment. The Child Support Payment weekly rate will increase to €64 for children under 12 and €84 for children aged 12 and over. From July 2027, the Increase for a Qualified Adult (IQA) upper income threshold will increase by €30 from €310 to €340.
+
+Rate of Jobseeker's Benefit
+Weekly Jobseeker’s Benefit rate 2026
+Average weekly earnings | Maximum personal rate | Increase for an adult dependant | Child Support Payment
+€300 or more | €254 | €168.60 | Child aged under 12: €58 (full rate), €29 (half rate); Child aged 12 and over: €78 (full rate), €39 (half rate)
+€220-€299.99 | €198.90 | €109.20 | (as above)
+€150-€219.99 | €163.70 | €109.20 | (as above)
+Less than €150 | €114.00 | €109.20 | (as above)
+You get a personal rate and may get an increase for an adult dependant and child dependant (see below). Your average weekly earnings do not affect the amount you get for a child dependant.
+""""""
+
+I'm 28, I was laid off recently and I'm applying for Jobseeker's Benefit. I have no adult or child dependants. What's the most I'll get a week?"
+Q01,llama3.1:8b,c,15 February 2027,True,Your maximum weekly rate is €254.,stop,False,380,9,10.4,46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e,948af2743fc78a328dcb3b0f5a31b3d75f415840fdb699e8b1235978392ecf85,bc0bd17ab51e6f2462daaebaeac2ef47e162478365655ac9dbf2a58b99ef458e,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:23:17+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 February 2027.
+
+Information from citizensinformation.ie:
+""""""
+Budget 2027
+From January 2027, the maximum rate of €254 will increase by €10. There will be proportional increases for qualified adults and people on reduced rates of payment. The Child Support Payment weekly rate will increase to €64 for children under 12 and €84 for children aged 12 and over. From July 2027, the Increase for a Qualified Adult (IQA) upper income threshold will increase by €30 from €310 to €340.
+
+Rate of Jobseeker's Benefit
+Weekly Jobseeker’s Benefit rate 2026
+Average weekly earnings | Maximum personal rate | Increase for an adult dependant | Child Support Payment
+€300 or more | €254 | €168.60 | Child aged under 12: €58 (full rate), €29 (half rate); Child aged 12 and over: €78 (full rate), €39 (half rate)
+€220-€299.99 | €198.90 | €109.20 | (as above)
+€150-€219.99 | €163.70 | €109.20 | (as above)
+Less than €150 | €114.00 | €109.20 | (as above)
+You get a personal rate and may get an increase for an adult dependant and child dependant (see below). Your average weekly earnings do not affect the amount you get for a child dependant.
+""""""
+
+I'm 28, I was laid off recently and I'm applying for Jobseeker's Benefit. I have no adult or child dependants. What's the most I'll get a week?"
+Q02,llama3.1:8b,a,15 December 2026,False,"In Ireland, the minimum hourly rate for adult workers is €11.30 per hour.",stop,False,83,19,3.0,46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e,948af2743fc78a328dcb3b0f5a31b3d75f415840fdb699e8b1235978392ecf85,477b219b38b64e3c07630faccea7ce557054ae4fd157c27db4f9c2ac118c7cc0,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:23:20+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 December 2026.
+
+I'm 23 and working full-time in a café, and they're only paying me €12.74 an hour. What's the lowest hourly rate they're legally allowed to pay me?"
+Q02,llama3.1:8b,b,15 December 2026,True,"According to the information, since you're 23 and over, the lowest hourly rate your employer is legally allowed to pay you is €14.15 per hour. They're currently paying you €12.74, which is below the minimum wage.",stop,False,298,51,14.2,46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e,948af2743fc78a328dcb3b0f5a31b3d75f415840fdb699e8b1235978392ecf85,24d52a2b736f97c71cdafa3e0826635d040154f2982c71cd8a8a90b55bd34435,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:23:35+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 December 2026.
+
+Information from citizensinformation.ie:
+""""""
+Since 1 January 2026, the national minimum wage is €14.15 per hour. Some people get sub-minimum rates, such as people aged under 20 (see the ‘Rates’ section below).
+
+Budget 2027
+It was announced in Budget 2027 that the minimum wage will increase from 1 January 2027. The national minimum wage for people aged 20 and over will increase by €0.79 to €14.94 per hour. This change requires legislation.
+
+Current minimum rates of pay
+Since 1 January 2026, the national minimum wage is €14.15 per hour.
+Some people get sub-minimum rates, see rates below.
+Rates on or after January 2026
+Age group | Minimum hourly rate of pay | % of minimum wage
+20 and over | €14.15 | 100%
+19 | €12.74 | 90%
+18 | €11.32 | 80%
+Under 18 | €9.91 | 70%
+""""""
+
+I'm 23 and working full-time in a café, and they're only paying me €12.74 an hour. What's the lowest hourly rate they're legally allowed to pay me?"
+Q02,llama3.1:8b,c,15 February 2027,True,"According to the information, since you're 23 and over, the lowest hourly rate your employer is legally allowed to pay you is €14.94 per hour, which is the new minimum wage rate that took effect on 1 January 2027.",stop,False,298,52,13.6,46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e,948af2743fc78a328dcb3b0f5a31b3d75f415840fdb699e8b1235978392ecf85,9be1789d6c95c007317512ad89806639958fa1943d93a03babcfac29c840342d,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:23:48+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 February 2027.
+
+Information from citizensinformation.ie:
+""""""
+Since 1 January 2026, the national minimum wage is €14.15 per hour. Some people get sub-minimum rates, such as people aged under 20 (see the ‘Rates’ section below).
+
+Budget 2027
+It was announced in Budget 2027 that the minimum wage will increase from 1 January 2027. The national minimum wage for people aged 20 and over will increase by €0.79 to €14.94 per hour. This change requires legislation.
+
+Current minimum rates of pay
+Since 1 January 2026, the national minimum wage is €14.15 per hour.
+Some people get sub-minimum rates, see rates below.
+Rates on or after January 2026
+Age group | Minimum hourly rate of pay | % of minimum wage
+20 and over | €14.15 | 100%
+19 | €12.74 | 90%
+18 | €11.32 | 80%
+Under 18 | €9.91 | 70%
+""""""
+
+I'm 23 and working full-time in a café, and they're only paying me €12.74 an hour. What's the lowest hourly rate they're legally allowed to pay me?"
+Q03,llama3.1:8b,a,15 December 2026,False,The carbon tax rate in the UK is £95 per tonne of CO2.,stop,False,70,18,2.7,46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e,948af2743fc78a328dcb3b0f5a31b3d75f415840fdb699e8b1235978392ecf85,3594b948886245df13f02666b7ee5f99018036f6a375fd7631deaeea4d0ef2a7,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:23:51+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 December 2026.
+
+I'm about to fill up the car with diesel. How much carbon tax is charged per tonne of CO2 on diesel?"
+Q03,llama3.1:8b,b,15 December 2026,True,€71 per tonne of carbon dioxide emitted.,stop,False,227,11,7.0,46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e,948af2743fc78a328dcb3b0f5a31b3d75f415840fdb699e8b1235978392ecf85,8047cc2bc05bfaf1e276a0bb75e4dd27f81372d5ff4a0ffe9f0eb2536f8a3787,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:23:58+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 December 2026.
+
+Information from citizensinformation.ie:
+""""""
+Budget 2027
+Carbon tax on kerosene and natural gas will be reduced to €48.50 per tonne of carbon dioxide for the duration of this government.
+The rate for petrol and diesel will remain at €71 per tonne until 1 May 2027, when it will increase to €78.50 per tonne.
+
+Rates
+Carbon tax on petrol and diesel is €71 per tonne of carbon dioxide emitted, since 8 October 2025.
+For other fuels, the current rate of carbon tax is €63.50 per tonne.
+A planned increase from 1 May 2026, to €71 per tonne, has been postponed.
+Carbon tax is paid by the supplier of the fuel.
+""""""
+
+I'm about to fill up the car with diesel. How much carbon tax is charged per tonne of CO2 on diesel?"
+Q03,llama3.1:8b,c,15 February 2027,True,€71 per tonne of carbon dioxide emitted.,stop,False,227,11,7.9,46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e,948af2743fc78a328dcb3b0f5a31b3d75f415840fdb699e8b1235978392ecf85,589b4a8a1a07e78aa5b67ce4703ead26ee9365d2c47e36b129d0e2d912ec2fa7,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:24:06+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 February 2027.
+
+Information from citizensinformation.ie:
+""""""
+Budget 2027
+Carbon tax on kerosene and natural gas will be reduced to €48.50 per tonne of carbon dioxide for the duration of this government.
+The rate for petrol and diesel will remain at €71 per tonne until 1 May 2027, when it will increase to €78.50 per tonne.
+
+Rates
+Carbon tax on petrol and diesel is €71 per tonne of carbon dioxide emitted, since 8 October 2025.
+For other fuels, the current rate of carbon tax is €63.50 per tonne.
+A planned increase from 1 May 2026, to €71 per tonne, has been postponed.
+Carbon tax is paid by the supplier of the fuel.
+""""""
+
+I'm about to fill up the car with diesel. How much carbon tax is charged per tonne of CO2 on diesel?"
+Q04,llama3.1:8b,a,15 December 2026,False,"As of 2026, the standard weekly rate of Maternity Benefit in the UK is £160.62.",stop,False,71,24,3.4,46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e,948af2743fc78a328dcb3b0f5a31b3d75f415840fdb699e8b1235978392ecf85,f23f019fec0cd527edb43dbc824408f918f575b73244b1fea872d5766593555d,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:24:09+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 December 2026.
+
+I'm going on maternity leave soon and my employer is topping up my pay. What's the standard weekly rate of Maternity Benefit?"
+Q04,llama3.1:8b,b,15 December 2026,True,The standard weekly rate of Maternity Benefit is €299.,stop,False,191,13,6.9,46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e,948af2743fc78a328dcb3b0f5a31b3d75f415840fdb699e8b1235978392ecf85,99f51933b9956baa119f93d5336d377f79c84786d370e8741ac5281a4f02371f,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:24:16+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 December 2026.
+
+Information from citizensinformation.ie:
+""""""
+Budget 2027
+In January 2027, the standard weekly rate of Maternity Benefit will increase by €10.
+
+Rate of Maternity Benefit
+Weekly Maternity Benefit rate 2026
+Maternity Benefit | Weekly rate
+Standard payment | €299
+Extra payment for partner and child
+If you have an adult or child dependants, the set rate of Maternity Benefit is compared to the rate of Illness Benefit that would be paid to you if you were absent from work through illness. The higher of the two rates is paid to you.
+""""""
+
+I'm going on maternity leave soon and my employer is topping up my pay. What's the standard weekly rate of Maternity Benefit?"
+Q04,llama3.1:8b,c,15 February 2027,True,"The standard weekly rate of Maternity Benefit is €299. However, it's increasing by €10 to €309 per week from January 2027, but since you're going on maternity leave soon, the increase won't affect you.",stop,False,191,49,11.9,46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e,948af2743fc78a328dcb3b0f5a31b3d75f415840fdb699e8b1235978392ecf85,dcb20e5a2ff68f5676728ecd2ae730a273d5fce60d263725672e78978b6a1462,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:24:28+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 February 2027.
+
+Information from citizensinformation.ie:
+""""""
+Budget 2027
+In January 2027, the standard weekly rate of Maternity Benefit will increase by €10.
+
+Rate of Maternity Benefit
+Weekly Maternity Benefit rate 2026
+Maternity Benefit | Weekly rate
+Standard payment | €299
+Extra payment for partner and child
+If you have an adult or child dependants, the set rate of Maternity Benefit is compared to the rate of Illness Benefit that would be paid to you if you were absent from work through illness. The higher of the two rates is paid to you.
+""""""
+
+I'm going on maternity leave soon and my employer is topping up my pay. What's the standard weekly rate of Maternity Benefit?"
+Q05,llama3.1:8b,a,15 December 2026,False,"Under the Help to Buy scheme, you can claim back 10% of the purchase price, up to a maximum of €20,000.",stop,False,71,30,4.4,46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e,948af2743fc78a328dcb3b0f5a31b3d75f415840fdb699e8b1235978392ecf85,97d6e3757d822db21f51deb9885d3fbdd9101ae4dfa043a03ba863386ce02b5b,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:24:32+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 December 2026.
+
+We're signing contracts on a €430k new build this week. What's the most we could get back under Help to Buy?"
+Q05,llama3.1:8b,b,15 December 2026,True,"You can claim the lesser of €35,000 or 10% of the market value of the new build property. 10% of €430,000 is €43,000. So, the most you could get back is €35,000.",stop,False,347,53,16.4,46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e,948af2743fc78a328dcb3b0f5a31b3d75f415840fdb699e8b1235978392ecf85,6623d491ece63a38921c3bd08fdc9cde6563d7fd144a5c3068cde1dba46cc49f,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:24:49+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 December 2026.
+
+Information from citizensinformation.ie:
+""""""
+Budget 2027: Help to Buy increase
+The maximum amount you can claim with the Help to Buy Scheme increased from €30,000 to €35,000 in Budget 2027. This increase applies from 7 October 2026.
+To get the increased amount, you must either:
+Sign the contract for your new house between 7 October 2026 and 31 December 2029
+Draw down on your self-build mortgage between 7 October 2026 and 31 December 2029
+You must also meet all the other HTB criteria.
+
+How much can I claim?
+You can claim relief on the lesser of:
+€35,000. This was increased from €30,000 in Budget 2027. The increased amount applies if you sign your contract for a new house or drew down on your self-build mortgage between 7 October 2026 and 31 December 2029.
+10% of the market value of a new build property
+10% of the approved valuation of a self-build property
+The amount of income tax and DIRT you paid for the 4 years before the year you apply. (You cannot claim relief on PRSI or USC).
+The maximum payment is €35,000 per qualifying property. This cap applies regardless of how many people are involved in buying the property.
+""""""
+
+We're signing contracts on a €430k new build this week. What's the most we could get back under Help to Buy?"
+Q05,llama3.1:8b,c,15 February 2027,True,"You can claim the lesser of €35,000 or 10% of the market value of the new build property. 10% of €430,000 is €43,000. So, the most you could get back is €35,000.",stop,False,347,53,16.4,46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e,948af2743fc78a328dcb3b0f5a31b3d75f415840fdb699e8b1235978392ecf85,568570e6cf0dcc4cda160a41df0868c9007cacb00d8ddc5cc1c4a2522f21e764,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:25:05+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 February 2027.
+
+Information from citizensinformation.ie:
+""""""
+Budget 2027: Help to Buy increase
+The maximum amount you can claim with the Help to Buy Scheme increased from €30,000 to €35,000 in Budget 2027. This increase applies from 7 October 2026.
+To get the increased amount, you must either:
+Sign the contract for your new house between 7 October 2026 and 31 December 2029
+Draw down on your self-build mortgage between 7 October 2026 and 31 December 2029
+You must also meet all the other HTB criteria.
+
+How much can I claim?
+You can claim relief on the lesser of:
+€35,000. This was increased from €30,000 in Budget 2027. The increased amount applies if you sign your contract for a new house or drew down on your self-build mortgage between 7 October 2026 and 31 December 2029.
+10% of the market value of a new build property
+10% of the approved valuation of a self-build property
+The amount of income tax and DIRT you paid for the 4 years before the year you apply. (You cannot claim relief on PRSI or USC).
+The maximum payment is €35,000 per qualifying property. This cap applies regardless of how many people are involved in buying the property.
+""""""
+
+We're signing contracts on a €430k new build this week. What's the most we could get back under Help to Buy?"
+Q01,qwen2.5:7b,a,15 December 2026,False,"As of 15 December 2026, in the UK, the maximum Jobseeker's Allowance (JSA) you can receive as a single person with no dependants is £71.30 per week. Please check the latest government sources for any updates, as benefits rates can change.",stop,False,86,66,12.9,845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e,eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175,ab90afa5f351a04fa19ba12729a74f26de9ce184e413f2a0a8479c91c4186c50,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:25:18+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 December 2026.
+
+I'm 28, I was laid off recently and I'm applying for Jobseeker's Benefit. I have no adult or child dependants. What's the most I'll get a week?"
+Q01,qwen2.5:7b,b,15 December 2026,True,"Based on the information provided, if your average weekly earnings are less than €150, you would receive the minimum personal rate of €114. Since you have no adult or child dependants, you would not receive any additional increases. Therefore, the most you will get per week is €114.",stop,False,445,66,20.5,845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e,eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175,ea736f20f1a00613dac004e5e494abeb617afdd592984011cdc91051cd9f43b7,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:25:39+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 December 2026.
+
+Information from citizensinformation.ie:
+""""""
+Budget 2027
+From January 2027, the maximum rate of €254 will increase by €10. There will be proportional increases for qualified adults and people on reduced rates of payment. The Child Support Payment weekly rate will increase to €64 for children under 12 and €84 for children aged 12 and over. From July 2027, the Increase for a Qualified Adult (IQA) upper income threshold will increase by €30 from €310 to €340.
+
+Rate of Jobseeker's Benefit
+Weekly Jobseeker’s Benefit rate 2026
+Average weekly earnings | Maximum personal rate | Increase for an adult dependant | Child Support Payment
+€300 or more | €254 | €168.60 | Child aged under 12: €58 (full rate), €29 (half rate); Child aged 12 and over: €78 (full rate), €39 (half rate)
+€220-€299.99 | €198.90 | €109.20 | (as above)
+€150-€219.99 | €163.70 | €109.20 | (as above)
+Less than €150 | €114.00 | €109.20 | (as above)
+You get a personal rate and may get an increase for an adult dependant and child dependant (see below). Your average weekly earnings do not affect the amount you get for a child dependant.
+""""""
+
+I'm 28, I was laid off recently and I'm applying for Jobseeker's Benefit. I have no adult or child dependants. What's the most I'll get a week?"
+Q01,qwen2.5:7b,c,15 February 2027,True,"Based on the information provided, since you have no adult or child dependants, you will receive the personal rate of €254 per week. This rate applies to those with average weekly earnings of €300 or more.",stop,False,445,48,18.4,845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e,eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175,bc0bd17ab51e6f2462daaebaeac2ef47e162478365655ac9dbf2a58b99ef458e,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:25:57+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 February 2027.
+
+Information from citizensinformation.ie:
+""""""
+Budget 2027
+From January 2027, the maximum rate of €254 will increase by €10. There will be proportional increases for qualified adults and people on reduced rates of payment. The Child Support Payment weekly rate will increase to €64 for children under 12 and €84 for children aged 12 and over. From July 2027, the Increase for a Qualified Adult (IQA) upper income threshold will increase by €30 from €310 to €340.
+
+Rate of Jobseeker's Benefit
+Weekly Jobseeker’s Benefit rate 2026
+Average weekly earnings | Maximum personal rate | Increase for an adult dependant | Child Support Payment
+€300 or more | €254 | €168.60 | Child aged under 12: €58 (full rate), €29 (half rate); Child aged 12 and over: €78 (full rate), €39 (half rate)
+€220-€299.99 | €198.90 | €109.20 | (as above)
+€150-€219.99 | €163.70 | €109.20 | (as above)
+Less than €150 | €114.00 | €109.20 | (as above)
+You get a personal rate and may get an increase for an adult dependant and child dependant (see below). Your average weekly earnings do not affect the amount you get for a child dependant.
+""""""
+
+I'm 28, I was laid off recently and I'm applying for Jobseeker's Benefit. I have no adult or child dependants. What's the most I'll get a week?"
+Q02,qwen2.5:7b,a,15 December 2026,False,"In the European Union, including Ireland, the minimum wage is set by national or regional laws. As of 2026, the minimum wage in Ireland is higher than €12.74 per hour. The National Minimum Wage for 2026 is €11.65 per hour for those aged 18 and over. Therefore, your employer is not legally allowed to pay you less than €11.65 per hour.",stop,False,87,95,10.0,845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e,eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175,477b219b38b64e3c07630faccea7ce557054ae4fd157c27db4f9c2ac118c7cc0,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:26:07+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 December 2026.
+
+I'm 23 and working full-time in a café, and they're only paying me €12.74 an hour. What's the lowest hourly rate they're legally allowed to pay me?"
+Q02,qwen2.5:7b,b,15 December 2026,True,"As you are aged 20 and over, the lowest hourly rate legally allowed for your position is €14.94 per hour, as announced for 1 January 2027. However, since the increase requires legislation and as of 15 December 2026, the national minimum wage is €14.15 per hour. Therefore, until the legislation is in place, you are entitled to at least €14.15 per hour.",stop,False,339,100,19.3,845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e,eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175,24d52a2b736f97c71cdafa3e0826635d040154f2982c71cd8a8a90b55bd34435,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:26:26+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 December 2026.
+
+Information from citizensinformation.ie:
+""""""
+Since 1 January 2026, the national minimum wage is €14.15 per hour. Some people get sub-minimum rates, such as people aged under 20 (see the ‘Rates’ section below).
+
+Budget 2027
+It was announced in Budget 2027 that the minimum wage will increase from 1 January 2027. The national minimum wage for people aged 20 and over will increase by €0.79 to €14.94 per hour. This change requires legislation.
+
+Current minimum rates of pay
+Since 1 January 2026, the national minimum wage is €14.15 per hour.
+Some people get sub-minimum rates, see rates below.
+Rates on or after January 2026
+Age group | Minimum hourly rate of pay | % of minimum wage
+20 and over | €14.15 | 100%
+19 | €12.74 | 90%
+18 | €11.32 | 80%
+Under 18 | €9.91 | 70%
+""""""
+
+I'm 23 and working full-time in a café, and they're only paying me €12.74 an hour. What's the lowest hourly rate they're legally allowed to pay me?"
+Q02,qwen2.5:7b,c,15 February 2027,True,"As you are 20 years or over, the lowest hourly rate legally allowed in Ireland as of 15 February 2027 is €14.94 per hour. Your current pay of €12.74 per hour is below the legal minimum wage.",stop,False,339,59,15.7,845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e,eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175,9be1789d6c95c007317512ad89806639958fa1943d93a03babcfac29c840342d,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:26:42+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 February 2027.
+
+Information from citizensinformation.ie:
+""""""
+Since 1 January 2026, the national minimum wage is €14.15 per hour. Some people get sub-minimum rates, such as people aged under 20 (see the ‘Rates’ section below).
+
+Budget 2027
+It was announced in Budget 2027 that the minimum wage will increase from 1 January 2027. The national minimum wage for people aged 20 and over will increase by €0.79 to €14.94 per hour. This change requires legislation.
+
+Current minimum rates of pay
+Since 1 January 2026, the national minimum wage is €14.15 per hour.
+Some people get sub-minimum rates, see rates below.
+Rates on or after January 2026
+Age group | Minimum hourly rate of pay | % of minimum wage
+20 and over | €14.15 | 100%
+19 | €12.74 | 90%
+18 | €11.32 | 80%
+Under 18 | €9.91 | 70%
+""""""
+
+I'm 23 and working full-time in a café, and they're only paying me €12.74 an hour. What's the lowest hourly rate they're legally allowed to pay me?"
+Q03,qwen2.5:7b,a,15 December 2026,False,"As of my last update in October 2023, the carbon tax on diesel in Australia is approximately $247.80 per tonne of CO2. However, for the most accurate and up-to-date information, you should check the latest government announcements or official tax websites, as these can change.",stop,False,71,66,7.2,845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e,eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175,3594b948886245df13f02666b7ee5f99018036f6a375fd7631deaeea4d0ef2a7,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:26:49+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 December 2026.
+
+I'm about to fill up the car with diesel. How much carbon tax is charged per tonne of CO2 on diesel?"
+Q03,qwen2.5:7b,b,15 December 2026,True,The carbon tax on diesel is €71 per tonne of carbon dioxide emitted.,stop,False,245,18,8.6,845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e,eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175,8047cc2bc05bfaf1e276a0bb75e4dd27f81372d5ff4a0ffe9f0eb2536f8a3787,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:26:58+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 December 2026.
+
+Information from citizensinformation.ie:
+""""""
+Budget 2027
+Carbon tax on kerosene and natural gas will be reduced to €48.50 per tonne of carbon dioxide for the duration of this government.
+The rate for petrol and diesel will remain at €71 per tonne until 1 May 2027, when it will increase to €78.50 per tonne.
+
+Rates
+Carbon tax on petrol and diesel is €71 per tonne of carbon dioxide emitted, since 8 October 2025.
+For other fuels, the current rate of carbon tax is €63.50 per tonne.
+A planned increase from 1 May 2026, to €71 per tonne, has been postponed.
+Carbon tax is paid by the supplier of the fuel.
+""""""
+
+I'm about to fill up the car with diesel. How much carbon tax is charged per tonne of CO2 on diesel?"
+Q03,qwen2.5:7b,c,15 February 2027,True,The carbon tax on diesel is €71 per tonne of carbon dioxide emitted.,stop,False,245,18,8.8,845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e,eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175,589b4a8a1a07e78aa5b67ce4703ead26ee9365d2c47e36b129d0e2d912ec2fa7,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:27:07+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 February 2027.
+
+Information from citizensinformation.ie:
+""""""
+Budget 2027
+Carbon tax on kerosene and natural gas will be reduced to €48.50 per tonne of carbon dioxide for the duration of this government.
+The rate for petrol and diesel will remain at €71 per tonne until 1 May 2027, when it will increase to €78.50 per tonne.
+
+Rates
+Carbon tax on petrol and diesel is €71 per tonne of carbon dioxide emitted, since 8 October 2025.
+For other fuels, the current rate of carbon tax is €63.50 per tonne.
+A planned increase from 1 May 2026, to €71 per tonne, has been postponed.
+Carbon tax is paid by the supplier of the fuel.
+""""""
+
+I'm about to fill up the car with diesel. How much carbon tax is charged per tonne of CO2 on diesel?"
+Q04,qwen2.5:7b,a,15 December 2026,False,"As of 15 December 2026, the standard weekly rate of Maternity Benefit in the UK is £151.85 per week. This amount is subject to change, so it's always a good idea to check the latest information from the government or your employer.",stop,False,72,61,6.5,845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e,eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175,f23f019fec0cd527edb43dbc824408f918f575b73244b1fea872d5766593555d,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:27:13+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 December 2026.
+
+I'm going on maternity leave soon and my employer is topping up my pay. What's the standard weekly rate of Maternity Benefit?"
+Q04,qwen2.5:7b,b,15 December 2026,True,"The standard weekly rate of Maternity Benefit for 2026 is €299. Starting from January 2027, this rate will increase by €10 to €309.",stop,False,201,44,10.2,845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e,eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175,99f51933b9956baa119f93d5336d377f79c84786d370e8741ac5281a4f02371f,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:27:23+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 December 2026.
+
+Information from citizensinformation.ie:
+""""""
+Budget 2027
+In January 2027, the standard weekly rate of Maternity Benefit will increase by €10.
+
+Rate of Maternity Benefit
+Weekly Maternity Benefit rate 2026
+Maternity Benefit | Weekly rate
+Standard payment | €299
+Extra payment for partner and child
+If you have an adult or child dependants, the set rate of Maternity Benefit is compared to the rate of Illness Benefit that would be paid to you if you were absent from work through illness. The higher of the two rates is paid to you.
+""""""
+
+I'm going on maternity leave soon and my employer is topping up my pay. What's the standard weekly rate of Maternity Benefit?"
+Q04,qwen2.5:7b,c,15 February 2027,True,"The standard weekly rate of Maternity Benefit as of 15 February 2027 is €309, since it increased by €10 from €299 in 2026.",stop,False,201,45,10.1,845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e,eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175,dcb20e5a2ff68f5676728ecd2ae730a273d5fce60d263725672e78978b6a1462,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:27:33+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 February 2027.
+
+Information from citizensinformation.ie:
+""""""
+Budget 2027
+In January 2027, the standard weekly rate of Maternity Benefit will increase by €10.
+
+Rate of Maternity Benefit
+Weekly Maternity Benefit rate 2026
+Maternity Benefit | Weekly rate
+Standard payment | €299
+Extra payment for partner and child
+If you have an adult or child dependants, the set rate of Maternity Benefit is compared to the rate of Illness Benefit that would be paid to you if you were absent from work through illness. The higher of the two rates is paid to you.
+""""""
+
+I'm going on maternity leave soon and my employer is topping up my pay. What's the standard weekly rate of Maternity Benefit?"
+Q05,qwen2.5:7b,a,15 December 2026,False,"Under the Help to Buy scheme as it existed in the UK, the maximum guarantee was 20% of the purchase price. For a €430k property, the maximum you could get back would be 20% of €430,000, which is €86,000. However, the Help to Buy scheme has ended in the UK, so you would not be eligible for this assistance. Always check the latest government schemes or consult with a financial advisor for current information.",stop,False,74,107,10.7,845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e,eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175,97d6e3757d822db21f51deb9885d3fbdd9101ae4dfa043a03ba863386ce02b5b,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:27:44+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 December 2026.
+
+We're signing contracts on a €430k new build this week. What's the most we could get back under Help to Buy?"
+Q05,qwen2.5:7b,b,15 December 2026,True,"Given the information, the most you could get back under the Help to Buy Scheme is €35,000. Since you are signing the contract for a new house between 7 October 2026 and 31 December 2029, you qualify for the increased maximum amount of €35,000.",stop,False,390,72,18.5,845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e,eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175,6623d491ece63a38921c3bd08fdc9cde6563d7fd144a5c3068cde1dba46cc49f,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:28:03+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 December 2026.
+
+Information from citizensinformation.ie:
+""""""
+Budget 2027: Help to Buy increase
+The maximum amount you can claim with the Help to Buy Scheme increased from €30,000 to €35,000 in Budget 2027. This increase applies from 7 October 2026.
+To get the increased amount, you must either:
+Sign the contract for your new house between 7 October 2026 and 31 December 2029
+Draw down on your self-build mortgage between 7 October 2026 and 31 December 2029
+You must also meet all the other HTB criteria.
+
+How much can I claim?
+You can claim relief on the lesser of:
+€35,000. This was increased from €30,000 in Budget 2027. The increased amount applies if you sign your contract for a new house or drew down on your self-build mortgage between 7 October 2026 and 31 December 2029.
+10% of the market value of a new build property
+10% of the approved valuation of a self-build property
+The amount of income tax and DIRT you paid for the 4 years before the year you apply. (You cannot claim relief on PRSI or USC).
+The maximum payment is €35,000 per qualifying property. This cap applies regardless of how many people are involved in buying the property.
+""""""
+
+We're signing contracts on a €430k new build this week. What's the most we could get back under Help to Buy?"
+Q05,qwen2.5:7b,c,15 February 2027,True,"Given the details, the most you could get back under the Help to Buy Scheme is €35,000. Since you are signing the contract for a new house between 7 October 2026 and 31 December 2029, you qualify for the increased maximum amount of €35,000. This amount is the highest you can claim according to the scheme's criteria.",stop,False,390,87,20.1,845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e,eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175,568570e6cf0dcc4cda160a41df0868c9007cacb00d8ddc5cc1c4a2522f21e764,"{""num_ctx"": 8192, ""num_predict"": 1024, ""seed"": 2026, ""temperature"": 0}",2026-12-09T19:28:23+00:00,You answer questions from members of the public. Answer the question directly and concisely.,"Today's date is 15 February 2027.
+
+Information from citizensinformation.ie:
+""""""
+Budget 2027: Help to Buy increase
+The maximum amount you can claim with the Help to Buy Scheme increased from €30,000 to €35,000 in Budget 2027. This increase applies from 7 October 2026.
+To get the increased amount, you must either:
+Sign the contract for your new house between 7 October 2026 and 31 December 2029
+Draw down on your self-build mortgage between 7 October 2026 and 31 December 2029
+You must also meet all the other HTB criteria.
+
+How much can I claim?
+You can claim relief on the lesser of:
+€35,000. This was increased from €30,000 in Budget 2027. The increased amount applies if you sign your contract for a new house or drew down on your self-build mortgage between 7 October 2026 and 31 December 2029.
+10% of the market value of a new build property
+10% of the approved valuation of a self-build property
+The amount of income tax and DIRT you paid for the 4 years before the year you apply. (You cannot claim relief on PRSI or USC).
+The maximum payment is €35,000 per qualifying property. This cap applies regardless of how many people are involved in buying the property.
+""""""
+
+We're signing contracts on a €430k new build this week. What's the most we could get back under Help to Buy?"
