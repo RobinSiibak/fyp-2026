@@ -20,3 +20,6 @@ Full log with evidence, alternatives, risks and rubric links is kept in the proc
 | 1 Dec 2026 | Truth defined by the page; reference dates 15 Dec 2026 / 15 Feb 2027; January page in the full study only | Social Welfare Bill 2026 timeline |
 | 2 Dec 2026 | RQ2 (192 answers) and RQ3 (+~15 non-Budget questions) in the full study; one API reference model in January | Novelty review §2–§3 |
 | 8 Dec 2026 | Repository layout set; scripts to be moved here from the server working copy | This commit |
+| 9 Dec 2026 | Prompt format approved: date on the first line of every prompt; page section labelled "Information from citizensinformation.ie:" with no snapshot date | Mini-study runner dry run |
+| 9 Dec 2026 | Llama 3.1's chat template mentions "Cutting Knowledge Date: December 2023" only inside its tools block – not sent without tools, so no date is injected; run goes ahead | `ollama show llama3.1:8b --template` |
+| 9 Dec 2026 | Mini-study cut to 5 questions (30 answers) after the questions slipped; question-writing rules written down (`questions/WRITING_GUIDE.md`); writing time ~2 min per question | Question drafts + timing |
