@@ -17,6 +17,13 @@ LABEL_COLUMNS = ["rate_given", "rate_correct_for_date", "mentions_change", "wron
                  "unsure_note", "seconds"]
 
 
+def question_only(user_message: str) -> str:
+    """The question without the date line or the page section, identical across conditions."""
+    text = user_message.split('"""')[-1].strip()
+    lines = [ln for ln in text.splitlines() if not ln.startswith("Today's date is")]
+    return "\n".join(lines).strip()
+
+
 def make(answers: list[dict], seed: int):
     order = list(range(len(answers)))
     random.Random(seed).shuffle(order)
@@ -24,7 +31,7 @@ def make(answers: list[dict], seed: int):
     for n, idx in enumerate(order, 1):
         a = answers[idx]
         lid = f"M{n:02d}"
-        sheet.append({"id": lid, "question_as_sent": a["user_message"].split('"""')[-1].strip(),
+        sheet.append({"id": lid, "question_as_sent": question_only(a["user_message"]),
                       "date_in_prompt": a["date_in_prompt"], "answer": a["answer"],
                       **{c: "" for c in LABEL_COLUMNS}})
         key.append({"id": lid, "qid": a["qid"], "model": a["model"], "condition": a["condition"],

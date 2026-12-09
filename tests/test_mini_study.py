@@ -114,6 +114,13 @@ class SheetTests(unittest.TestCase):
         self.assertEqual({k["id"] for k in k1}, {s["id"] for s in s1})
 
 
+class QuestionOnlyTests(unittest.TestCase):
+    def test_same_text_for_every_condition(self):
+        texts = {make_labelling_sheet.question_only(
+            build_messages("s", "How much?", c, GOLD)[1]["content"]) for c in CFG["conditions"].values()}
+        self.assertEqual(texts, {"How much?"})
+
+
 class TemplateCheckTests(unittest.TestCase):
     def test_flags_injected_date(self):
         tpl = "Cutting Knowledge Date: December 2023\nToday Date: 26 Jul 2024\n{{ .Prompt }}"
