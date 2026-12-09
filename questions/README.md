@@ -12,7 +12,25 @@
 | `rate_current` | Rate in the main text (truth for 15 Dec 2026) |
 | `rate_announced` | Rate in the Budget 2027 box (truth for 15 Feb 2027) |
 | `effective_date_on_page` | What the page says, e.g. "from January 2027" |
+| `checklist` | 3–5 facts a good answer contains, separated by ` \| ` (labelling guide §3.4) |
 | `core_items` | Checklist items marked core (labelling guide §3.4) |
 | `minutes_to_write` | Timing – sets the full-study N |
 
 Truth is defined by the page (decision 1 Dec 2026).
+
+## Worked example (format only – check every figure against your snapshot)
+`Q01.txt` in `gold_sections/` = the rates section of the Jobseeker's Benefit page, pasted word for word from the 12 Oct snapshot **including the Budget 2027 box**.
+
+| Column | Example |
+|---|---|
+| qid | Q01 |
+| question | I'm 34 and was let go last month after six years in a full-time job. What's the most Jobseeker's Benefit I can get a week? |
+| gold_section_file | questions/gold_sections/Q01.txt |
+| rate_current | €254 per week |
+| rate_announced | €264 per week (+€10) |
+| effective_date_on_page | From January 2027 |
+| checklist | Maximum personal rate is €254/week \| Rate depends on previous earnings (lower rates below the top band) \| Increase for a qualified adult/child is extra \| Apply through Intreo/MyWelfare |
+| core_items | 1 |
+| minutes_to_write | 14 |
+
+Rules for a good question: written the way a person would ask; no date in it (the runner adds it); one clear figure as the answer; the person's details make only one rate apply (no "it depends").
