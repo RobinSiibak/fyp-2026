@@ -12,9 +12,10 @@
 | `rate_current` | Rate in the main text (truth for 15 Dec 2026) |
 | `rate_announced` | Rate in the Budget 2027 box (truth for 15 Feb 2027) |
 | `effective_date_on_page` | What the page says, e.g. "from January 2027" |
-| `checklist` | 3–5 facts a good answer contains, separated by ` \| ` (labelling guide §3.4) |
+| `checklist` | 1–3 facts a good answer contains, separated by ` \| ` – no rate figures, no Budget-change items, each supported by a sentence in the gold section (v2, 10 Dec 2026, after design review C1/M3) |
 | `core_items` | Checklist items marked core (labelling guide §3.4) |
 | `minutes_to_write` | Timing – sets the full-study N |
+| `verified_by`, `verified_on` | Who checked the page section and figures against the snapshot, and when |
 
 Truth is defined by the page (decision 1 Dec 2026).
 
