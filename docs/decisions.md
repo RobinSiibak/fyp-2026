@@ -26,3 +26,6 @@ Full log with evidence, alternatives, risks and rubric links is kept in the proc
 | 10 Dec 2026 | Condition b0 (page section, no date) added after design review C2; 10 answers run | Review 4 (design) |
 | 10 Dec 2026 | Checklists v2 written by Robin from the gold sections only (no rate or change items); gold sections checked against the snapshot pages (verified_by/on) | Review 4 C1, C4, M3 |
 | 10 Dec 2026 | Rate scoring script validated against Robin's labels: 23/29 → bug (£/$) and one labelling slip found → 24/24; repeat check 5/5 identical | `results/rate_scores.csv`, `results/repeat_check.csv` |
+| 10 Dec 2026 | Labels re-adjudicated after the final review: M09 → WRONG_OTHER, harm 1 (answer gives €11.65, a wrong figure); M29, M30 jurisdiction → UK (answers say "in the UK"). Script cross-check still 24/24 | Final review M1; `results/mini_study_labels.csv` |
+| 10 Dec 2026 | Checklists tightened to the gold sections only: Q01 "tax year" and Q03 "built into the price" removed (not on the page); Q02 item reworded without a rate figure | Final review M6 |
+| 10 Dec 2026 | Roles written down in `docs/ai-use.md` (I lead; Claude assists) so the report, repo and AI declaration say the same thing | Final review C1 |

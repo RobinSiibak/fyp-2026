@@ -34,7 +34,7 @@ Between the Budget (6 Oct 2026) and January 2027, many Citizens Information page
 | `data/` | Data notes, licence, snapshot checksums (raw snapshots are not committed) |
 | `questions/` | Mini-study questions and checklists |
 | `results/` | Model answers (CSV) and labels |
-| `docs/` | Decision log, design notes |
+| `docs/` | Decision log (`decisions.md`), roles and AI use (`ai-use.md`) |
 
 ## Set-up
 - Models via [Ollama](https://ollama.com) on a CPU-only server (i5-12500T, 32 GB): `llama3.1:8b`, `qwen2.5:7b`
