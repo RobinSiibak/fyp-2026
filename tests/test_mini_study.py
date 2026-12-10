@@ -168,6 +168,7 @@ class ScoreRateTests(unittest.TestCase):
         self.assertEqual(c("up to €30,000", "b0", self.t["Q05"]), ("WRONG_PERIOD", False))
         self.assertEqual(c("€203", "a", self.t["Q01"]), ("WRONG_OTHER", True))
         self.assertEqual(c("Contact Intreo.", "a", self.t["Q01"]), ("NO_FIGURE", False))
+        self.assertEqual(c("It is £71.30 in the UK", "a", self.t["Q01"]), ("WRONG_OTHER", True))
 
 
 class RepeatCheckTests(unittest.TestCase):

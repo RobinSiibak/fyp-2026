@@ -15,7 +15,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-FIG = re.compile(r"€\s?(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)(k)?|(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)\s?(?:euro|EUR)\b",
+FIG = re.compile(r"[€£$]\s?(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)(k)?|(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)\s?(?:euro|EUR)\b",
                  re.IGNORECASE)
 
 
