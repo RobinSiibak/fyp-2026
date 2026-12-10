@@ -16,19 +16,21 @@ Between the Budget (6 Oct 2026) and January 2027, many Citizens Information page
 | RQ3 | With and without the correct page section, how often would acting on the answer cost the person money or an entitlement (harm 0–3)? | Jan 2027 |
 
 ## Status (10 Dec 2026)
-- ✅ Two snapshots of citizensinformation.ie (5 Oct pre-Budget, 12 Oct post-Budget; 1,856 pages each) under written CIB permission (21 Oct)
+- ✅ Two snapshots of citizensinformation.ie (5 Oct pre-Budget: 1,853 pages; 12 Oct post-Budget: 1,856 pages) under written CIB permission (21 Oct)
 - ✅ Snapshot comparison: 75 content-changed pages, 59 with a new Budget 2027 box
 - ✅ Pilot (13 Oct): 2 models, 46 answers, speeds measured on CPU
 - ✅ Re-scope, labelling guide v1, question shortlist, novelty review (Nov–Dec)
 - ✅ Mini-study run (9 Dec): 5 Budget-sensitive questions × 2 models × 3 conditions = 30 answers (cut from the planned 10 questions / 60 answers – questions slipped)
-- ⏳ Added 10 Dec: condition b0 (page section, no date) – 10 answers, so RQ1's "does stating the date help?" has an experiment
-- ⏳ Labelling, results
+- ✅ Added 10 Dec: condition b0 (page section, no date) – 10 answers (a December baseline; re-run after the change in January)
+- ✅ Labelling (10 Dec, 40 answers, without the key), script cross-check (`src/score_rate.py`) and repeat check (5/5 identical) – see `results/`
 - ⏳ January snapshot + full study
 
 ## Layout
 | Folder | Contents |
 |---|---|
-| `src/` | Crawler, snapshot comparison, model runner (to be moved here from the server working copy) |
+| `src/` | Mini-study runner, template check, labelling sheet, rate scoring, repeat check |
+| `src/data_collection/` | Snapshot crawler (`ci_snapshot.py`) and snapshot comparison (`compare_snapshots.py`) |
+| `src/pilot/` | October pilot (`pilot_run.py`) and prompt-speed test (`prompt_speed.py`) |
 | `data/` | Data notes, licence, snapshot checksums (raw snapshots are not committed) |
 | `questions/` | Mini-study questions and checklists |
 | `results/` | Model answers (CSV) and labels |
