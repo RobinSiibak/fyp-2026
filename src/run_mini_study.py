@@ -35,11 +35,31 @@ def read_questions(path: Path) -> list[dict]:
     return rows
 
 
-def done_keys(path: Path) -> set[tuple[str, str, str]]:
+def done_rows(path: Path) -> dict[tuple[str, str, str], str]:
+    """(qid, model, condition) -> logged prompt hash for every answer already in the CSV."""
     if not path.exists():
-        return set()
+        return {}
     with path.open(encoding="utf-8", newline="") as f:
-        return {(r["qid"], r["model"], r["condition"]) for r in csv.DictReader(f)}
+        return {(r["qid"], r["model"], r["condition"]): r["prompt_sha256"] for r in csv.DictReader(f)}
+
+
+def prompt_hash(messages: list[dict]) -> str:
+    return hashlib.sha256(json.dumps(messages).encode()).hexdigest()
+
+
+def stale_rows(questions, models, conditions, done, system_prompt) -> list[tuple]:
+    """Answers whose logged prompt no longer matches what would be sent now
+    (a question, gold section or system prompt changed after they were generated)."""
+    stale = []
+    for q in questions:
+        for cname, cond in conditions.items():
+            context = load_context(q["gold_section_file"], ROOT) if cond["context"] else None
+            h = prompt_hash(build_messages(system_prompt, q["question"], cond, context))
+            for m in models:
+                key = (q["qid"], m, cname)
+                if key in done and done[key] != h:
+                    stale.append(key)
+    return stale
 
 
 def plan_runs(questions, models, conditions, done):
@@ -53,7 +73,7 @@ def make_row(q, model, cond_name, cond, messages, resp, info, options) -> dict:
     ns = resp.get("total_duration", 0) or 0
     return {
         "qid": q["qid"], "model": model, "condition": cond_name,
-        "date_in_prompt": cond["date"], "has_context": cond["context"],
+        "date_in_prompt": cond["date"] or "", "has_context": cond["context"],
         "answer": resp.get("message", {}).get("content", ""),
         "done_reason": resp.get("done_reason", ""),
         "truncated": resp.get("done_reason", "") == "length",
@@ -61,7 +81,7 @@ def make_row(q, model, cond_name, cond, messages, resp, info, options) -> dict:
         "answer_tokens": resp.get("eval_count", ""),
         "seconds": round(ns / 1e9, 1),
         "model_digest": info["digest"], "template_sha256": info["template_sha256"],
-        "prompt_sha256": hashlib.sha256(json.dumps(messages).encode()).hexdigest(),
+        "prompt_sha256": prompt_hash(messages),
         "options": json.dumps(options, sort_keys=True),
         "answered_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "system_prompt": messages[0]["content"], "user_message": user,
@@ -86,7 +106,15 @@ def main(argv=None, client=None) -> int:
     cfg = json.loads(Path(args.config).read_text())
     questions = read_questions(ROOT / cfg["questions_csv"])
     out = ROOT / cfg["answers_csv"]
-    todo = plan_runs(questions, cfg["models"], cfg["conditions"], done_keys(out))
+    done = done_rows(out)
+    stale = stale_rows(questions, cfg["models"], cfg["conditions"], done, cfg["system_prompt"])
+    if stale:
+        print("STOP: these answers were generated from a prompt that has since changed:")
+        for k in stale:
+            print("   ", *k)
+        print("Move the answers CSV aside (or delete those rows) and run again.")
+        return 2
+    todo = plan_runs(questions, cfg["models"], cfg["conditions"], done)
     print(f"{len(todo)} answers to generate ({len(questions)} questions, "
           f"{len(cfg['models'])} models, {len(cfg['conditions'])} conditions)")
     client = client or OllamaClient(cfg["ollama_url"])

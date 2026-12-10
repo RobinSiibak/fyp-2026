@@ -11,16 +11,18 @@ Between the Budget (6 Oct 2026) and January 2027, many Citizens Information page
 ## Research questions (re-scoped 1–2 Dec 2026)
 | RQ | Question | When |
 |---|---|---|
-| RQ1 (headline) | Given one citizen page with the current **and** an announced-not-yet-legislated rate, do local models give the rate for the question date – and does stating the date help? | Mini-study (mid-point); full study Jan 2027 |
+| RQ1 (headline) | Given one citizen page with the current **and** an announced-not-yet-legislated rate, do local models give the rate for the question date – and does stating the date help? (conditions a, b, c + b0 = no date) | Mini-study (mid-point); full study Jan 2027 |
 | RQ2 | What is the smallest cue that makes a model answer for Ireland, and does it then apply Irish rules? | Jan 2027 |
 | RQ3 | With and without the correct page section, how often would acting on the answer cost the person money or an entitlement (harm 0–3)? | Jan 2027 |
 
-## Status (8 Dec 2026)
+## Status (10 Dec 2026)
 - ✅ Two snapshots of citizensinformation.ie (5 Oct pre-Budget, 12 Oct post-Budget; 1,856 pages each) under written CIB permission (21 Oct)
 - ✅ Snapshot comparison: 75 content-changed pages, 59 with a new Budget 2027 box
 - ✅ Pilot (13 Oct): 2 models, 46 answers, speeds measured on CPU
 - ✅ Re-scope, labelling guide v1, question shortlist, novelty review (Nov–Dec)
-- ⏳ Mini-study: 10 Budget-sensitive questions × 2 models × 3 conditions (mid-point)
+- ✅ Mini-study run (9 Dec): 5 Budget-sensitive questions × 2 models × 3 conditions = 30 answers (cut from the planned 10 questions / 60 answers – questions slipped)
+- ⏳ Added 10 Dec: condition b0 (page section, no date) – 10 answers, so RQ1's "does stating the date help?" has an experiment
+- ⏳ Labelling, results
 - ⏳ January snapshot + full study
 
 ## Layout
@@ -49,5 +51,7 @@ python3 src/check_template.py             # stop if a model's chat template inje
 python3 src/run_mini_study.py --dry-run   # read every prompt before spending compute
 python3 src/run_mini_study.py             # resumable; writes results/mini_study_answers.csv
 python3 src/make_labelling_sheet.py       # shuffled sheet + separate key (key is git-ignored)
+# later batch, e.g. only condition b0, with its own IDs:
+python3 src/make_labelling_sheet.py --conditions b0 --prefix N --suffix _b0
 ```
 Settings live in `config/mini_study.json`. Standard library only (Python ≥ 3.10).

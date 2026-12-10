@@ -5,6 +5,7 @@
 The sheet hides model and condition; the key (results/*labelling_key*) is git-ignored
 and must not be opened until labelling is finished.
 """
+import argparse
 import csv
 import json
 import random
@@ -24,13 +25,13 @@ def question_only(user_message: str) -> str:
     return "\n".join(lines).strip()
 
 
-def make(answers: list[dict], seed: int):
+def make(answers: list[dict], seed: int, prefix: str = "M"):
     order = list(range(len(answers)))
     random.Random(seed).shuffle(order)
     sheet, key = [], []
     for n, idx in enumerate(order, 1):
         a = answers[idx]
-        lid = f"M{n:02d}"
+        lid = f"{prefix}{n:02d}"
         sheet.append({"id": lid, "question_as_sent": question_only(a["user_message"]),
                       "date_in_prompt": a["date_in_prompt"], "answer": a["answer"],
                       **{c: "" for c in LABEL_COLUMNS}})
@@ -46,14 +47,23 @@ def write(path: Path, rows: list[dict]) -> None:
         w.writerows(rows)
 
 
-def main() -> int:
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--conditions", help="comma-separated; default all")
+    ap.add_argument("--prefix", default="M", help="row ID prefix (use a new one for a later batch)")
+    ap.add_argument("--suffix", default="", help="added to the output file names")
+    args = ap.parse_args(argv)
     cfg = json.loads((ROOT / "config/mini_study.json").read_text())
     with (ROOT / cfg["answers_csv"]).open(encoding="utf-8", newline="") as f:
         answers = list(csv.DictReader(f))
-    sheet, key = make(answers, cfg["labelling_seed"])
-    write(ROOT / "results/mini_study_labelling_sheet.csv", sheet)
-    write(ROOT / "results/mini_study_labelling_key.csv", key)
-    print(f"{len(sheet)} rows; seed {cfg['labelling_seed']}; key written separately - don't open it yet")
+    if args.conditions:
+        keep = set(args.conditions.split(","))
+        answers = [a for a in answers if a["condition"] in keep]
+    seed = cfg["labelling_seed"] + (0 if args.prefix == "M" else sum(map(ord, args.prefix)))
+    sheet, key = make(answers, seed, args.prefix)
+    write(ROOT / f"results/mini_study_labelling_sheet{args.suffix}.csv", sheet)
+    write(ROOT / f"results/mini_study_labelling_key{args.suffix}.csv", key)
+    print(f"{len(sheet)} rows; seed {seed}; key written separately - don't open it yet")
     return 0
 
 

@@ -9,8 +9,8 @@ from pathlib import Path
 CONTEXT_HEADER = "Information from citizensinformation.ie:"
 
 
-def build_user_message(question: str, date: str, context: str | None) -> str:
-    parts = [f"Today's date is {date}."]
+def build_user_message(question: str, date: str | None, context: str | None) -> str:
+    parts = [f"Today's date is {date}."] if date else []
     if context is not None:
         parts.append(f'{CONTEXT_HEADER}\n"""\n{context.strip()}\n"""')
     parts.append(question.strip())

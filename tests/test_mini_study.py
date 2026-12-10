@@ -49,6 +49,12 @@ class PromptTests(unittest.TestCase):
                    for c in CFG["conditions"].values()}
         self.assertEqual(len(systems), 1)
 
+    def test_b0_has_context_but_no_date(self):
+        b0 = build_messages("sys", "How much?", CFG["conditions"]["b0"], GOLD)[1]["content"]
+        b = build_messages("sys", "How much?", CFG["conditions"]["b"], GOLD)[1]["content"]
+        self.assertNotIn("Today's date", b0)
+        self.assertEqual(b0, b.replace("Today's date is 15 December 2026.\n\n", ""))
+
     def test_context_condition_without_gold_fails(self):
         with self.assertRaises(ValueError):
             build_messages("sys", "q", CFG["conditions"]["b"], None)
@@ -76,8 +82,9 @@ class RunnerTests(unittest.TestCase):
         client = FakeClient()
         runner.main(["--config", str(self.cfg_path)], client=client)
         rows = self.rows()
-        self.assertEqual(len(rows), 2 * 2 * 3)
-        self.assertEqual(len({(r["qid"], r["model"], r["condition"]) for r in rows}), 12)
+        n = 2 * 2 * len(CFG["conditions"])
+        self.assertEqual(len(rows), n)
+        self.assertEqual(len({(r["qid"], r["model"], r["condition"]) for r in rows}), n)
         self.assertTrue(all(json.loads(r["options"])["temperature"] == 0 for r in rows))
         self.assertTrue(all(r["model_digest"] == "sha256:fake" for r in rows))
 
@@ -86,7 +93,14 @@ class RunnerTests(unittest.TestCase):
         second = FakeClient()
         runner.main(["--config", str(self.cfg_path)], client=second)
         self.assertEqual(second.calls, [])
-        self.assertEqual(len(self.rows()), 12)
+        self.assertEqual(len(self.rows()), 2 * 2 * len(CFG["conditions"]))
+
+    def test_changed_prompt_stops_the_run(self):
+        runner.main(["--config", str(self.cfg_path)], client=FakeClient())
+        (self.tmp / "gold.txt").write_text(GOLD + "\nedited", encoding="utf-8")
+        again = FakeClient()
+        self.assertEqual(runner.main(["--config", str(self.cfg_path)], client=again), 2)
+        self.assertEqual(again.calls, [])
 
     def test_truncation_flag(self):
         q = {"qid": "Q01"}

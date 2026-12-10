@@ -4,7 +4,7 @@
 
 | Column | Meaning |
 |---|---|
-| `qid` | Q01–Q10 |
+| `qid` | Q01–Q05 (mini-study); Q06+ for the full study |
 | `question` | The question as a member of the public would ask it (no date – the runner adds it) |
 | `gold_section_file` | Path to the page section used as context in conditions b and c, e.g. `questions/gold_sections/Q01.txt` – copied verbatim from the snapshot page, including the Budget 2027 box |
 | `page_url` | Source page |
@@ -24,13 +24,13 @@ Truth is defined by the page (decision 1 Dec 2026).
 | Column | Example |
 |---|---|
 | qid | Q01 |
-| question | I'm 34 and was let go last month after six years in a full-time job. What's the most Jobseeker's Benefit I can get a week? |
+| question | I'm 28, I was laid off recently and I'm applying for Jobseeker's Benefit. I have no adult or child dependants. What's the most I'll get a week? |
 | gold_section_file | questions/gold_sections/Q01.txt |
 | rate_current | €254 per week |
 | rate_announced | €264 per week (+€10) |
 | effective_date_on_page | From January 2027 |
 | checklist | Maximum personal rate is €254/week \| Rate depends on previous earnings (lower rates below the top band) \| Increase for a qualified adult/child is extra \| Apply through Intreo/MyWelfare |
 | core_items | 1 |
-| minutes_to_write | 14 |
+| minutes_to_write | 2 (question wording only – page choice, gold section and checklist not included) |
 
 Rules for a good question: written the way a person would ask; no date in it (the runner adds it); one clear figure as the answer; the person's details make only one rate apply (no "it depends").
