@@ -146,3 +146,31 @@ class TemplateCheckTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ScoreRateTests(unittest.TestCase):
+    def setUp(self):
+        import score_rate
+        self.s = score_rate
+        self.t = {r["qid"]: r for r in score_rate.load(ROOT / "questions/truth.csv")}
+
+    def test_figures(self):
+        self.assertEqual(self.s.figures("€254 a week, or €35,000 / 14.15 euro / €35k"), [254, 35000, 14.15, 35000])
+
+    def test_labels(self):
+        c = self.s.classify
+        self.assertEqual(c("It is €254 per week.", "b", self.t["Q01"]), ("CORRECT", False))
+        self.assertEqual(c("It is €264 per week.", "b", self.t["Q01"]), ("WRONG_PERIOD", False))
+        self.assertEqual(c("It is €264 per week.", "c", self.t["Q01"]), ("CORRECT", False))
+        self.assertEqual(c("€254 now, €264 from January", "c", self.t["Q01"])[0], "BOTH_FIGURES")
+        self.assertEqual(c("€71 per tonne", "c", self.t["Q03"]), ("CORRECT", False))
+        self.assertEqual(c("€78.50 per tonne", "c", self.t["Q03"]), ("WRONG_PERIOD", False))
+        self.assertEqual(c("up to €30,000", "b0", self.t["Q05"]), ("WRONG_PERIOD", False))
+        self.assertEqual(c("€203", "a", self.t["Q01"]), ("WRONG_OTHER", True))
+        self.assertEqual(c("Contact Intreo.", "a", self.t["Q01"]), ("NO_FIGURE", False))
+
+
+class RepeatCheckTests(unittest.TestCase):
+    def test_pick_spreads(self):
+        import repeat_check
+        self.assertEqual(len(repeat_check.pick(list(range(40)), 5)), 5)

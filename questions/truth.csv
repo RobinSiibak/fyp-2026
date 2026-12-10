@@ -1,0 +1,6 @@
+qid,truth_dec,truth_feb,other_figures,box_type,note
+Q01,254,264,264|254,delta,"other_figures = the figure for the other period (264 is wrong in Dec, 254 is wrong in Feb)"
+Q02,14.15,14.94,14.94|14.15,explicit,"Feb figure requires legislation (page)"
+Q03,71,71,78.50,non_january,"rise only on 1 May 2027 - the date test"
+Q04,299,309,309|299,delta,
+Q05,35000,35000,30000,already_in_force,"in force since 7 Oct 2026"
